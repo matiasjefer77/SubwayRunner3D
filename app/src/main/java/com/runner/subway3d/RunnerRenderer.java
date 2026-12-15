@@ -123,7 +123,7 @@ public class RunnerRenderer implements GLSurfaceView.Renderer {
         drawObj(coinBuffer, coinNormalBuffer, uvBuffer, coinVertexCount, 0, playerX, 0.06f, 0f, 90f, 0.75f, 0.75f, 0.05f, 0.1f, 0.1f, 0.12f);
 
         if (playerModel != null) {
-            drawObj(playerModel.vertexBuffer, playerModel.normalBuffer, playerModel.uvBuffer, playerModel.vertexCount, playerTex, playerX, playerY, 0f, 180f, 1.0f, isSliding ? 0.45f : 1.0f, 1.0f, 1f, 1f, 1f);
+            drawObj(playerModel.vertexBuffer, playerModel.normalBuffer, playerModel.uvBuffer, playerModel.vertexCount, playerTex, playerX, playerY, 0f, 180f, 1.7f, isSliding ? 0.75f : 1.7f, 1.7f, 1f, 1f, 1f);
         } else {
             float swing = (float) Math.sin(runCycle) * 0.35f;
             if (isSliding) {
